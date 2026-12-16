@@ -6,7 +6,7 @@ Interactive plots and full derivations are up at [aestheticentropy.com](https://
 
 ## Simulation Setup
 
-* **Rounds 1–1,500 (Additive trading):** Agents start with $\$750$ and execute random pairwise $\pm \$2$ transfers (floored at $\$0.10$). The wealth distribution relaxes into an exponential equilibrium ($q \approx 1$).
+* **Rounds 1–1,500 (Additive trading):** Agents start with $`\$750`$ and execute random pairwise $`\pm \$2`$ transfers (floored at $`\$0.10`$). transfers (floored at $\$0.10$). The wealth distribution relaxes into an exponential equilibrium ($q \approx 1$).
 * **Rounds 1,501–6,000 (Multiplicative market):** Agents allocate $60\%$ of their equity each round into a shared risky asset. Round returns combine Gaussian noise ($\sigma = 4\%$) with price impact from net order imbalance (`toxicity = 0.015`), generating heavy-tailed returns and Pareto wealth condensation ($q > 1$).
 
 ## Estimation & Methods
